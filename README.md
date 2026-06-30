@@ -377,7 +377,7 @@
 2026-06-30T12:35:53.218+0530    done dumping `sample\_mflix.embedded\_movies` (3483 documents)
 
 ```
-
+-------------------------------------------------------------------------------------------------------------------------
 ```
 
 C:\\Users\\Admin\\Downloads\\mongodb-database-tools-windows-x86\_64-100.17.0\\mongodb-database-tools-windows-x86\_64-100.17.0\\bin>mongoexport --uri="mongodb+srv://yashacker:Iamyash@reactdb.d04du.mongodb.net/ReactDB" --collection="your\_collection\_name" --out="./MongDB\_Data/data.json"
