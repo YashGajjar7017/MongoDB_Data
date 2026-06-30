@@ -1,0 +1,1 @@
+{"indexes":[{"v":{"$numberInt":"2"},"key":{"_id":{"$numberInt":"1"}},"name":"_id_"}],"uuid":"7678eca78e834afe835cbb97d99f734d","collectionName":"planets","type":"collection"}

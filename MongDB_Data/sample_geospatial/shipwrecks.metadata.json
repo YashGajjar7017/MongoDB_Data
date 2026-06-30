@@ -1,0 +1,1 @@
+{"indexes":[{"v":{"$numberInt":"2"},"key":{"_id":{"$numberInt":"1"}},"name":"_id_"},{"v":{"$numberInt":"2"},"key":{"coordinates":"2dsphere"},"name":"coordinates_2dsphere","background":true,"2dsphereIndexVersion":{"$numberInt":"3"}}],"uuid":"20b53afe846843a4bbed9ce76c594fc4","collectionName":"shipwrecks","type":"collection"}

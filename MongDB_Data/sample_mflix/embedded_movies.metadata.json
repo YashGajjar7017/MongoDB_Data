@@ -1,0 +1,1 @@
+{"indexes":[{"v":{"$numberInt":"2"},"key":{"_id":{"$numberInt":"1"}},"name":"_id_"}],"uuid":"63de709eed6d4ef683c0e5399db6e1b1","collectionName":"embedded_movies","type":"collection"}
